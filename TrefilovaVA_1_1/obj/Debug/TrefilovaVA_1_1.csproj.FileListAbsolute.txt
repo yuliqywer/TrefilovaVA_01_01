@@ -1,0 +1,15 @@
+C:\Users\Пользователь\Desktop\TrefilovaVA_1_1\TrefilovaVA_1_1\bin\Debug\TrefilovaVA_1_1.exe.config
+C:\Users\Пользователь\Desktop\TrefilovaVA_1_1\TrefilovaVA_1_1\bin\Debug\TrefilovaVA_1_1.exe
+C:\Users\Пользователь\Desktop\TrefilovaVA_1_1\TrefilovaVA_1_1\bin\Debug\TrefilovaVA_1_1.pdb
+C:\Users\Пользователь\Desktop\TrefilovaVA_1_1\TrefilovaVA_1_1\obj\Debug\TrefilovaVA_1_1.csproj.AssemblyReference.cache
+C:\Users\Пользователь\Desktop\TrefilovaVA_1_1\TrefilovaVA_1_1\obj\Debug\MainWindow.g.cs
+C:\Users\Пользователь\Desktop\TrefilovaVA_1_1\TrefilovaVA_1_1\obj\Debug\App.g.cs
+C:\Users\Пользователь\Desktop\TrefilovaVA_1_1\TrefilovaVA_1_1\obj\Debug\TrefilovaVA_1_1_MarkupCompile.cache
+C:\Users\Пользователь\Desktop\TrefilovaVA_1_1\TrefilovaVA_1_1\obj\Debug\TrefilovaVA_1_1_MarkupCompile.lref
+C:\Users\Пользователь\Desktop\TrefilovaVA_1_1\TrefilovaVA_1_1\obj\Debug\MainWindow.baml
+C:\Users\Пользователь\Desktop\TrefilovaVA_1_1\TrefilovaVA_1_1\obj\Debug\TrefilovaVA_1_1.g.resources
+C:\Users\Пользователь\Desktop\TrefilovaVA_1_1\TrefilovaVA_1_1\obj\Debug\TrefilovaVA_1_1.Properties.Resources.resources
+C:\Users\Пользователь\Desktop\TrefilovaVA_1_1\TrefilovaVA_1_1\obj\Debug\TrefilovaVA_1_1.csproj.GenerateResource.cache
+C:\Users\Пользователь\Desktop\TrefilovaVA_1_1\TrefilovaVA_1_1\obj\Debug\TrefilovaVA_1_1.csproj.CoreCompileInputs.cache
+C:\Users\Пользователь\Desktop\TrefilovaVA_1_1\TrefilovaVA_1_1\obj\Debug\TrefilovaVA_1_1.exe
+C:\Users\Пользователь\Desktop\TrefilovaVA_1_1\TrefilovaVA_1_1\obj\Debug\TrefilovaVA_1_1.pdb
